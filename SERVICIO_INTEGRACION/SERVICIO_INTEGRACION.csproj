@@ -18,7 +18,7 @@
     <DebugSymbols>true</DebugSymbols>
     <DebugType>full</DebugType>
     <Optimize>false</Optimize>
-    <OutputPath>..\..\..\..\..\..\Instaladores\INSTAL_SERV_MRMS_08_PROD\</OutputPath>
+    <OutputPath>..\..\..\..\..\..\Instaladores\INSTAL_SERV_MRMS_09_PROD\</OutputPath>
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
