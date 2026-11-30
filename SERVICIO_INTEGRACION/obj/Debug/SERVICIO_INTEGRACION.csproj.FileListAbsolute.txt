@@ -28,7 +28,6 @@ C:\Instaladores\INSTAL_SERV_MRMS_08_PROD\VIALE_ServicioMigracionRMS.pdb
 C:\Instaladores\INSTAL_SERV_MRMS_09_PROD\VIALE_ServicioMigracionRMS.exe.config
 C:\Instaladores\INSTAL_SERV_MRMS_09_PROD\VIALE_ServicioMigracionRMS.exe
 C:\Instaladores\INSTAL_SERV_MRMS_09_PROD\VIALE_ServicioMigracionRMS.pdb
-C:\Users\Administrator\Documents\Projects Steven 2026\SERVICIO_INTEGRACION\SERVICIO_INTEGRACION\obj\Debug\SERVICIO_INTEGRACION.csproj.AssemblyReference.cache
 C:\Users\Administrator\Documents\Projects Steven 2026\SERVICIO_INTEGRACION\SERVICIO_INTEGRACION\obj\Debug\Interop.SAPbobsCOM.dll
 C:\Users\Administrator\Documents\Projects Steven 2026\SERVICIO_INTEGRACION\SERVICIO_INTEGRACION\obj\Debug\SERVICIO_INTEGRACION.csproj.ResolveComReference.cache
 C:\Users\Administrator\Documents\Projects Steven 2026\SERVICIO_INTEGRACION\SERVICIO_INTEGRACION\obj\Debug\SERVICIO_INTEGRACION.ProjectInstaller.resources
