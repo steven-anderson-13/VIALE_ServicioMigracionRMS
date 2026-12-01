@@ -272,10 +272,32 @@ namespace SERVICIO_INTEGRACION.Sap
                 .Select(x => x.U_ARGNS_TALLA)
                 .Where(x => !string.IsNullOrWhiteSpace(x))
                 .Distinct()
-                .OrderBy(x => Convert.ToInt32(x))
+                .OrderBy(x => ObtenerOrdenTalla(x))
                 .ToList();
 
             return string.Join("/", tallas);
+        }
+        private int ObtenerOrdenTalla(string talla)
+        {
+            // Tallas numéricas
+            if (int.TryParse(talla, out int tallaNumerica))
+                return tallaNumerica;
+
+            // Tallas comerciales
+            switch (talla)
+            {
+                case "XXS": return 1000;
+                case "XS": return 1001;
+                case "S": return 1002;
+                case "M": return 1003;
+                case "L": return 1004;
+                case "XL": return 1005;
+                case "XXL": return 1006;
+                case "XXXL": return 1007;
+                case "TU": return 1008;
+
+                default: return 2000;
+            }
         }
 
         // =====================================================
