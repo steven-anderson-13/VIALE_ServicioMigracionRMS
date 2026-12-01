@@ -21,7 +21,7 @@ namespace SERVICIO_INTEGRACION
     {
         private System.Timers.Timer _timer;
         private readonly object _lock = new object();
-        private const int Minutos = 3;
+        private const int Minutos = 2;
 
         protected override void OnStart(string[] args)
         {
